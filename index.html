@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Магазин электроники</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Магазин электроники</h1>
+    <div class="header-right">
+      <div id="auth-guest">
+        <input id="email" type="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Пароль">
+        <button id="login-btn">Войти</button>
+        <button id="register-btn">Регистрация</button>
+      </div>
+      <div id="auth-user" hidden>
+        <span id="user-email"></span>
+        <a id="admin-link" href="admin.html" hidden>Админка</a>
+        <button id="logout-btn">Выйти</button>
+      </div>
+      <div class="cart">
+        <span>Корзина: <span id="cart-count">0</span> шт. на <span id="cart-sum">0</span> ₽</span>
+        <button id="clear-cart">Очистить</button>
+        <button id="checkout">Оформить заказ</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="filters">
+      <input id="search" placeholder="Поиск по названию">
+      <select id="category"><option value="">Все категории</option></select>
+      <select id="sort">
+        <option value="">По умолчанию</option>
+        <option value="price_asc">Сначала дешёвые</option>
+        <option value="price_desc">Сначала дорогие</option>
+      </select>
+    </div>
+    <div id="catalog" class="catalog"></div>
+    <div class="pager">
+      <button id="prev">← Назад</button>
+      <span id="page-info"></span>
+      <button id="next">Вперёд →</button>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
